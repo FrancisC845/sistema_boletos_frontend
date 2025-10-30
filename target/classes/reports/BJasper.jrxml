@@ -1,0 +1,182 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="BJasper" language="java" pageWidth="595" pageHeight="842" columnWidth="535" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="c72f96d9-38c2-435f-af49-97a4a2b29c57">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="687"/>
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="Sample DB"/>
+	<style name="Title" forecolor="#FFFFFF" fontName="Times New Roman" fontSize="50.0" bold="false"/>
+	<style name="SubTitle" forecolor="#666666" fontName="Times New Roman" fontSize="18.0" bold="false"/>
+	<style name="Column header" forecolor="#666666" fontName="Times New Roman" fontSize="14.0" bold="true"/>
+	<style name="Detail" mode="Transparent" fontName="Times New Roman"/>
+	<style name="Row" mode="Transparent" fontName="Times New Roman" pdfFontName="Times-Roman">
+		<conditionalStyle mode="Opaque" backcolor="#F0EFEF">
+			<conditionExpression><![CDATA[$V{REPORT_COUNT}%2 == 0]]></conditionExpression>
+		</conditionalStyle>
+	</style>
+	<query language="SQL"><![CDATA[select * from venta]]></query>
+	<field name="id_venta" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_venta"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_venta"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="venta"/>
+	</field>
+	<field name="id_usuario" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_usuario"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_usuario"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="venta"/>
+	</field>
+	<field name="fecha_venta" class="java.util.Date">
+		<property name="com.jaspersoft.studio.field.name" value="fecha_venta"/>
+		<property name="com.jaspersoft.studio.field.label" value="fecha_venta"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="venta"/>
+	</field>
+	<field name="total_venta" class="java.lang.Double">
+		<property name="com.jaspersoft.studio.field.name" value="total_venta"/>
+		<property name="com.jaspersoft.studio.field.label" value="total_venta"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="venta"/>
+	</field>
+	<field name="createdAt" class="java.sql.Timestamp">
+		<property name="com.jaspersoft.studio.field.name" value="createdAt"/>
+		<property name="com.jaspersoft.studio.field.label" value="createdAt"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="venta"/>
+	</field>
+	<field name="updatedAt" class="java.sql.Timestamp">
+		<property name="com.jaspersoft.studio.field.name" value="updatedAt"/>
+		<property name="com.jaspersoft.studio.field.label" value="updatedAt"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="venta"/>
+	</field>
+	<field name="cantidad" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.tree.path" value="venta"/>
+		<property name="com.jaspersoft.studio.field.label" value="cantidad"/>
+		<property name="com.jaspersoft.studio.field.name" value="cantidad"/>
+	</field>
+	<background height="802" splitType="Stretch"/>
+	<title height="94" splitType="Stretch">
+		<element kind="staticText" uuid="7a8ee983-690c-4f4d-9330-42613bd3d628" x="95" y="65" width="380" height="29" forecolor="#030303" fontSize="22.0" bold="true" hTextAlign="Center" style="SubTitle">
+			<text><![CDATA[Ventas del mes ]]></text>
+		</element>
+		<element kind="frame" uuid="29f958b3-9df5-4ee0-905e-9fd33029926f" mode="Opaque" x="-20" y="-20" width="597" height="85" forecolor="#006699" backcolor="#006699">
+			<element kind="staticText" uuid="cf1fabd8-9376-4a95-a65d-c762a7404011" x="-1" y="10" width="591" height="65" fontSize="54.0" bold="false" hTextAlign="Center" style="Title">
+				<text><![CDATA[Reporte de ventas]]></text>
+			</element>
+			<box>
+				<pen lineWidth="1.5" lineStyle="Solid" lineColor="#030303"/>
+			</box>
+		</element>
+	</title>
+	<pageHeader splitType="Stretch"/>
+	<columnHeader height="27" splitType="Stretch">
+		<element kind="frame" uuid="793d06e1-d7cc-4d62-ad99-d289a8ce0026" x="275" y="0" width="295" height="20">
+			<element kind="staticText" uuid="30c24496-fcf9-403e-a12e-5a2f4a3ddd12" positionType="Float" mode="Opaque" x="-241" y="0" width="84" height="20" forecolor="#000000" backcolor="#1489FD" fontName="Arial" bold="false" hTextAlign="Center" style="Column header">
+				<text><![CDATA[Venta]]></text>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a0074f32-6f17-49af-a095-05fed66498f6"/>
+				<box style="Column header">
+					<pen lineWidth="1.5" lineStyle="Solid" lineColor="#030303"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="86a21ce5-0d26-4391-9891-4d7784d5a117" positionType="Float" mode="Opaque" x="-157" y="0" width="84" height="20" forecolor="#000000" backcolor="#1489FD" fontName="Arial" bold="false" hTextAlign="Center" style="Column header">
+				<text><![CDATA[ Usuario]]></text>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3c32c43d-834f-409b-9269-f20cf5ec4673"/>
+				<box style="Column header">
+					<pen lineWidth="1.5" lineColor="#030303"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="e29aec83-b0f6-40b6-9d21-211252172804" positionType="Float" mode="Opaque" x="-73" y="0" width="110" height="20" forecolor="#000000" backcolor="#1489FD" fontName="Arial" bold="false" hTextAlign="Center" style="Column header">
+				<text><![CDATA[Fecha de venta]]></text>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f6aab90a-5f98-49a1-8c1c-2ef572eb4eb6"/>
+				<box style="Column header">
+					<pen lineWidth="1.5" lineStyle="Solid" lineColor="#030303"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="5edf02a6-e2e1-46fc-a533-e874ed371f07" positionType="Float" mode="Opaque" x="37" y="0" width="102" height="20" forecolor="#000000" backcolor="#1489FD" fontName="Arial" bold="false" hTextAlign="Center" style="Column header">
+				<text><![CDATA[Total de venta]]></text>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="8518eb80-f438-403d-ad8e-5685f00b2c5d"/>
+				<box style="Column header">
+					<pen lineWidth="1.5" lineStyle="Solid" lineColor="#030303"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="98509343-9d83-4c3c-ab80-8973d35abecb" positionType="Float" mode="Opaque" x="139" y="0" width="102" height="20" forecolor="#000000" backcolor="#1489FD" fontName="Arial" bold="false" hTextAlign="Center" style="Column header">
+				<text><![CDATA[Total Boletos]]></text>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="8518eb80-f438-403d-ad8e-5685f00b2c5d"/>
+				<box style="Column header">
+					<pen lineWidth="1.5" lineStyle="Solid" lineColor="#030303"/>
+				</box>
+			</element>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="25" splitType="Stretch">
+			<element kind="frame" uuid="dec77cf2-1014-4b3e-9934-7f0c65a83bce" x="275" y="0" width="255" height="20">
+				<element kind="textField" uuid="8dbb8dc0-f9aa-4d4f-9cab-9cd7b42f7eb1" positionType="Float" x="-241" y="-7" width="84" height="18" fontName="Arial" fontSize="14.0" textAdjust="StretchHeight" blankWhenNull="true" bold="false" hTextAlign="Center" style="Detail">
+					<expression><![CDATA[$F{id_venta}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a0074f32-6f17-49af-a095-05fed66498f6"/>
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<box style="Detail">
+						<pen lineWidth="1.5" lineStyle="Solid" lineColor="#030303"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="93a79a8d-800b-47b8-98a5-273f3a51a10b" positionType="Float" x="-157" y="-7" width="84" height="18" fontName="Arial" fontSize="14.0" textAdjust="StretchHeight" blankWhenNull="true" bold="false" hTextAlign="Center" style="Detail">
+					<expression><![CDATA[$F{id_usuario}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3c32c43d-834f-409b-9269-f20cf5ec4673"/>
+					<box style="Detail">
+						<pen lineWidth="1.5" lineStyle="Solid"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="c875b469-78fc-4e29-ae9c-7514ffd96b30" positionType="Float" x="-73" y="-7" width="110" height="18" fontName="Arial" fontSize="14.0" textAdjust="StretchHeight" blankWhenNull="true" bold="false" hTextAlign="Center" style="Detail">
+					<expression><![CDATA[$F{fecha_venta}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f6aab90a-5f98-49a1-8c1c-2ef572eb4eb6"/>
+					<box style="Detail">
+						<pen lineWidth="1.5" lineStyle="Solid"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="802853ac-e421-4a3e-92c0-29659bae690b" positionType="Float" x="37" y="-7" width="102" height="18" fontName="Arial" fontSize="14.0" textAdjust="StretchHeight" blankWhenNull="true" bold="false" hTextAlign="Center" style="Detail">
+					<expression><![CDATA[$F{total_venta}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="8518eb80-f438-403d-ad8e-5685f00b2c5d"/>
+					<box style="Detail">
+						<pen lineWidth="1.5" lineStyle="Solid"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="78d7b005-cb6a-4bf4-be74-670a8d154349" positionType="Float" x="140" y="-7" width="102" height="18" fontName="Arial" fontSize="14.0" textAdjust="StretchHeight" blankWhenNull="true" bold="false" hTextAlign="Center" style="Detail">
+					<expression><![CDATA[$F{cantidad}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="8518eb80-f438-403d-ad8e-5685f00b2c5d"/>
+					<box style="Detail">
+						<pen lineWidth="1.5" lineStyle="Solid"/>
+					</box>
+				</element>
+			</element>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</band>
+	</detail>
+	<columnFooter height="7" splitType="Stretch">
+		<element kind="line" uuid="0a05d19c-77ff-48d5-91d6-460d221419e5" positionType="FixRelativeToBottom" x="0" y="3" width="555" height="1">
+			<pen lineWidth="0.5" lineColor="#999999"/>
+		</element>
+	</columnFooter>
+	<pageFooter height="13" splitType="Stretch">
+		<element kind="frame" uuid="21b8ec89-3912-4f38-b1d2-846c348d496b" mode="Opaque" x="2" y="0" width="555" height="13" forecolor="#D0B48E" backcolor="#006699">
+			<element kind="textField" uuid="2f1f4647-386f-4ee9-b3b1-779c70fd7960" x="513" y="0" width="40" height="13" forecolor="#FFFFFF" fontSize="10.0" evaluationTime="Report" bold="false" vTextAlign="Middle" style="Column header">
+				<expression><![CDATA[" " + $V{PAGE_NUMBER}]]></expression>
+			</element>
+			<element kind="textField" uuid="c50a7647-9d9b-4145-89d7-15adb353fac4" x="433" y="0" width="80" height="13" forecolor="#FFFFFF" fontSize="10.0" bold="false" hTextAlign="Right" vTextAlign="Middle" style="Column header">
+				<expression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></expression>
+			</element>
+		</element>
+	</pageFooter>
+	<summary height="322" splitType="Stretch">
+		<element kind="chart" chartType="bar" uuid="5b613eb5-b39b-4acf-a7c1-e02749b63454" x="-15" y="40" width="578" height="230" evaluationTime="Report">
+			<dataset kind="category">
+				<series>
+					<seriesExpression><![CDATA["Cantidad de boletos"]]></seriesExpression>
+					<categoryExpression><![CDATA[$F{fecha_venta}]]></categoryExpression>
+					<valueExpression><![CDATA[$F{cantidad}]]></valueExpression>
+					<itemHyperlink linkType="None" linkTarget="Self"/>
+				</series>
+			</dataset>
+			<plot categoryAxisLabelColor="#000000" categoryAxisTickLabelColor="#000000" categoryAxisLineColor="#000000" valueAxisLabelColor="#000000" valueAxisTickLabelColor="#000000" valueAxisLineColor="#000000">
+				<categoryAxisLabelExpression><![CDATA["Fecha de venta"]]></categoryAxisLabelExpression>
+				<valueAxisLabelExpression><![CDATA["Valores"]]></valueAxisLabelExpression>
+				<itemLabel/>
+			</plot>
+		</element>
+	</summary>
+</jasperReport>
